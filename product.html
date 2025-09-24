@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Product</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="shortcut icon" href="/public/logo.webp" type="image/x-icon">
+</head>
+
+<body>
+    <div class="menu">
+
+        <div>
+            <div class="cross">
+                <i class="ri-close-large-line" id="crossB"></i>
+            </div>
+            <hr>
+            <div class="navElem">
+                <ul>
+                    <li class="nav-item"><a class="nav-link" href="/index.html">HOME</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="/about.html">ABOUT</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="/product.html">PRODUCT</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="/">CONTACT</a></li>
+
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="main">
+
+        <header class="head-nav">
+
+            <nav class="nav contain">
+                <div class="logo">
+
+                    <a href="index.html">
+                        <img src="/images/logo.webp" alt="" width="100px">
+
+                    </a>
+
+                </div>
+
+                <div class="nav-items">
+                    <ul>
+
+                        <div class="nav-item-box">
+                            <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+
+                            <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+
+                            <li class="nav-item"><a class="nav-link" href="product.html">PRODUCT</a></li>
+
+                            <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+                        </div>
+
+                        <li class="nav-item"><i class="ri-menu-line" id="menu-icon"></i></li>
+
+                        <li class="nav-item"><a class="nav-link cartbg" id="cart" href="addToCart.html"><i
+                                    id="cartBottom" class="ri-shopping-cart-2-fill">0</i>
+                            </a></li>
+                    </ul>
+                </div>
+
+
+            </nav>
+        </header>
+
+        <main>
+
+            <section class="offers-box">
+                <div id=1 class="offer">
+                    <div class="offer-text">
+                        <p class="offer-p1">NEW YEAR SALE</p>
+                        <h2 class="offer-heading">Get And Extra 50% Off</h2>
+                        <a class="offer-link" href="#">SHOP NOW</a>
+                    </div>
+
+                    <div class="offer-img">
+                        <img id=img-${idx} src="images/Laptop.png" alt="">
+                    </div>
+                </div>
+                <div id=2 class="offer">
+                    <div class="offer-text">
+                        <p class="offer-p1">NEW YEAR SALE</p>
+                        <h2 class="offer-heading">40% Discount On Speakers</h2>
+                        <a class="offer-link" href="#">SHOP NOW</a>
+                    </div>
+
+                    <div class="offer-img">
+                        <img id=img-${idx} src="images/phone.png" alt="">
+                    </div>
+                </div>
+                <div id=3 class="offer">
+                    <div class="offer-text">
+                        <p class="offer-p1">NEW YEAR SALE</p>
+                        <h2 class="offer-heading">Get And Extra 50% Off</h2>
+                        <a class="offer-link" href="#">SHOP NOW</a>
+                    </div>
+
+                    <div class="offer-img">
+                        <img id=img-${idx} src="images/image-from-rawpixel-id-15559791-png.png" alt="">
+                    </div>
+                </div>
+
+
+            </section>
+
+            <section class="policies">
+
+                <div id=1 class="policy">
+                    <i class="ri-truck-fill"></i>
+                    <div class="policy-text">
+                        <h3>worldwide shipping</h3>
+                        <p>order above ₹100</p>
+                    </div>
+                </div>
+                <div id=2 class="policy">
+                    <i class="ri-reply-all-fill"></i>
+                    <div class="policy-text">
+                        <h3>Easy 30 Day Returns</h3>
+                        <p>Back Returns in 7 Days</p>
+                    </div>
+                </div>
+                <div id=3 class="policy">
+                    <i class="ri-refund-2-line"></i>
+                    <div class="policy-text">
+                        <h3>money back guarantee</h3>
+                        <p>guarantee with in 30-Days</p>
+                    </div>
+                </div>
+                <div id=4 class="policy">
+                    <i class="ri-customer-service-fill"></i>
+                    <div class="policy-text">
+                        <h3>Easy Online Support</h3>
+                        <p>24/7 Any time support</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <div class="product-line">
+                <h2>Products</h2>
+                <div class="search-box">
+                    <input type="text" placeholder="Search Product" class="Search-Input">
+                </div>
+            </div>
+
+            <section id="products-section">
+
+
+            </section>
+
+
+            <template id="productTemplate">
+
+                <div class="cards" id="cardValue">
+                    <article class="information card">
+
+                        <span class="category"></span>
+
+                        <div class="imageContanier">
+                            <img class="porductImage" src="" alt="">
+                        </div>
+
+                        <h2 class="productName"></h2>
+
+                        <div class="productRating">
+                            <i class="ri-star-s-fill"></i>
+                            <i class="ri-star-s-fill"></i>
+                            <i class="ri-star-s-fill"></i>
+                            <i class="ri-star-s-fill"></i>
+                            <i class="ri-star-s-fill"></i>
+                        </div>
+
+                        <p class="productDescription"></p>
+
+                        <p class="productPrice"></p>
+
+                        <div class="productStockElement">
+                            <p class="productProperty">Total Stocks Available</p>
+                            <p class="productStock"></p>
+                        </div>
+
+                        <div class="productQuantityElement">
+                            <p class="productProperty">Quantity(Pieces)</p>
+
+                            <div class="stockElement">
+                                <button class="QuantityIncrease">+</button>
+                                <p class="productQuantity">1</p>
+                                <button class="QuantityDecrease">-</button>
+                            </div>
+                        </div>
+
+                        <button class="button cartbg add-to-card">
+                            <i class="ri-shopping-cart-2-fill"></i>Add To Cart
+                        </button>
+                    </article>
+                </div>
+
+            </template>
+
+        </main>
+
+        <footer class="footBar">
+
+            <div class="footer-container">
+                <div class="content_1">
+                    <p>Welcome to Samay EcomStore, your ultimate destination for
+                        cutting-edge gadgets!</p>
+                    <img src="/images/cards.png" alt="">
+                </div>
+
+                <div class="content_2">
+                    <div class="content_I">
+                        <h4>SHOPPING</h4>
+                        <a href="#">Computer Store</a>
+                        <a href="#">Laptop Store</a>
+                        <a href="#">Accessories</a>
+                        <a href="#">Sales & Discount</a>
+                    </div>
+                    <div class="content_II">
+                        <h4>Experience</h4>
+                        <a href="./contact.html">Contact Us</a>
+                        <a href="" target="_blank">Payment Method</a>
+                        <a href="" target="_blank">Delivery</a>
+                        <a href="" target="_blank">Return and Exchange</a>
+                    </div>
+                    <div class="content_III">
+                        <h4>NEWSLETTER</h4>
+                        <p>Be the first to know about new<br />arrivals, sales & promos!</p>
+                        <div class="f-mail">
+                            <input type="email" placeholder="Your Email" />
+                            <i class="bx bx-envelope"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </footer>
+
+    </div>
+
+
+    <script type="module" src="main.js"></script>
+
+</body>
+
+</html>

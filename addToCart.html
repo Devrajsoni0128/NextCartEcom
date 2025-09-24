@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecommerce AddToCart</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="shortcut icon" href="/public/logo.webp" type="image/x-icon">
+</head>
+
+<body>
+
+    <div class="menu">
+
+        <div>
+          <div class="cross">
+            <i class="ri-close-large-line" id="crossB"></i>
+          </div>
+          <hr>
+          <div class="navElem">
+            <ul>
+              <li class="nav-item"><a class="nav-link" href="/index.html">HOME</a></li>
+    
+              <li class="nav-item"><a class="nav-link" href="/about.html">ABOUT</a></li>
+    
+              <li class="nav-item"><a class="nav-link" href="/product.html">PRODUCT</a></li>
+    
+              <li class="nav-item"><a class="nav-link" href="/">CONTACT</a></li>
+    
+            </ul>
+          </div>
+        </div>
+    
+      </div>
+
+  <div class="main">
+
+    <header class="head-nav">
+        <nav class="nav contain">
+            <div class="logo">
+    
+              <a href="index.html">
+                <img src="/images/logo.webp" alt="" width="100px">
+    
+              </a>
+    
+            </div>
+    
+            <div class="nav-items">
+              <ul>
+    
+                <div class="nav-item-box">
+                  <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+    
+                  <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+    
+                  <li class="nav-item"><a class="nav-link" href="product.html">PRODUCT</a></li>
+    
+                  <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+                </div>
+    
+                <li class="nav-item"><i class="ri-menu-line" id="menu-icon"></i></li>
+    
+                <li class="nav-item"><a class="nav-link cartbg" id="cart" href="addToCart.html"><i id="cartBottom"
+                      class="ri-shopping-cart-2-fill">0</i>
+                  </a></li>
+              </ul>
+            </div>
+    
+    
+          </nav>
+    </header>
+
+    <main>
+
+      <section class="addToCartElement">
+        <h1 style="margin: 30px 0px 0px 60px; text-decoration: underline;">Cart Product</h1>
+        <div id="productCartContainer">
+
+
+        </div>
+
+        <div class="productCartTotal">
+          <div class="productCartTotalElement">
+            <h4>Selected Offer Summary</h4>
+
+            <div class="productOrderTotal">
+              <p>Sub Total:</p>
+              <p class="productSubTotal">0</p>
+            </div>
+
+            <div class="productOrderTax">
+              <p>Tax:</p>
+              <p class="productTax">₹50</p>
+            </div>
+            <hr />
+            <div class="productFinal">
+              <p>Final Total:</p>
+              <p class="productFinalTotal">0</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <template id="productCartTemplate">
+      <div class="cards" id="cardValue">
+        <article class="information [ card ]">
+          <div>
+            <span class="category"></span>
+          </div>
+          <div class="imageContainer">
+            <img class="productImage" src="" alt="" />
+          </div>
+
+          <h2 class="productName"></h2>
+
+          <p class="productPrice"></p>
+
+          <div class="stockElement">
+            <button class="cartIncrement">+</button>
+            <p class="productQuantity" data-quantity="1">1</p>
+            <button class="cartDecrement">-</button>
+          </div>
+
+          <button class="add-to-cart-button remove-to-cart-button button cartbg">
+            Remove
+          </button>
+        </article>
+      </div>
+    </template>
+
+    <footer class="footBar">
+
+        <div class="footer-container">
+            <div class="content_1">
+                <p>Welcome to Samay EcomStore, your ultimate destination for
+                    cutting-edge gadgets!</p>
+                <img src="/images/cards.png" alt="">
+            </div>
+
+            <div class="content_2">
+                <div class="content_I">
+                    <h4>SHOPPING</h4>
+                    <a href="#">Computer Store</a>
+                    <a href="#">Laptop Store</a>
+                    <a href="#">Accessories</a>
+                    <a href="#">Sales & Discount</a>
+                </div>
+                <div class="content_II">
+                    <h4>Experience</h4>
+                    <a href="./contact.html">Contact Us</a>
+                    <a href="" target="_blank">Payment Method</a>
+                    <a href="" target="_blank">Delivery</a>
+                    <a href="" target="_blank">Return and Exchange</a>
+                </div>
+                <div class="content_III">
+                    <h4>NEWSLETTER</h4>
+                    <p>Be the first to know about new<br />arrivals, sales & promos!</p>
+                    <div class="f-mail">
+                        <input type="email" placeholder="Your Email" />
+                        <i class="bx bx-envelope"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+  </div>
+  <script type="module" src="showAddToCartCards.js"></script>
+
+</body>
+
+</html>
